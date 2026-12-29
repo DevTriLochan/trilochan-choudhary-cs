@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bronze — Bridal Studio &amp; Women's Beauty Parlour in Bokaro Steel City</title>
+  <meta name="description" content="The Bronze Women's Beauty Parlour &amp; Bridal Studio in Bari Co-operative Colony, Bokaro Steel City. Rated 4.9★ on Google &amp; Justdial for Airbrush HD bridal makeup, engagement glam, hair artistry, and pre-bridal rituals." />
+  <meta name="keywords" content="The Bronze Bokaro, bridal makeup artist Bokaro, beauty parlour Bari Co-operative Colony, airbrush HD bridal makeup Bokaro Steel City, women's salon Marafari Bokaro" />
+  <meta name="theme-color" content="#14100D" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Bronze — Bridal Studio &amp; Beauty Atelier, Bokaro" />
+  <meta property="og:description" content="4.9★ rated bridal artistry, airbrush HD makeup, hair styling &amp; skin rituals at Plot 915, Bari Co-operative Colony, Bokaro Steel City." />
+  <meta property="og:image" content="assets/images/hero-bridal.jpg" />
+
+  <!-- Minimal Inline Bronze Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314100D'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23B8864E' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' letter-spacing='2' fill='%23F4EDE4'%3ETB%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "The Bronze Women's Beauty Parlour & Bridal Studio",
+    "image": "assets/images/salon-interior.jpg",
+    "telephone": "+91-99317-10150",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plot No. 915, Bari Co-operative Colony, Marafari",
+      "addressLocality": "Bokaro Steel City",
+      "addressRegion": "Jharkhand",
+      "postalCode": "827012",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Monday",
+        "opens": "10:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "20:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "241"
+    },
+    "foundingDate": "2021-02"
+  }
+  </script>
+</head>
+<body>
+  <!-- Subtle Film Grain Texture -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Continuous Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal Custom Cursor Ring (Desktop Pointer Only) -->
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brandLogo" aria-label="The Bronze Home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">
+          <span class="brand-name">The Bronze</span>
+          <span class="brand-sub">Bridal Studio · Bokaro</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#atelier" class="nav-link" id="navAtelier">Atelier</a>
+        <a href="#lookbook" class="nav-link" id="navLookbook">Lookbook</a>
+        <a href="#services" class="nav-link" id="navServices">Services</a>
+        <a href="#journey" class="nav-link" id="navJourney">Bridal Journey</a>
+        <a href="#praise" class="nav-link" id="navPraise">Reviews</a>
+        <a href="#book" class="nav-cta" id="navBook">Book a Date</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <p class="drawer-eyebrow">Bari Co-operative Colony · Est. 2021</p>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a href="#atelier" class="drawer-link"><span>01</span>Atelier</a>
+        <a href="#lookbook" class="drawer-link"><span>02</span>Lookbook</a>
+        <a href="#services" class="drawer-link"><span>03</span>Services &amp; Menu</a>
+        <a href="#journey" class="drawer-link"><span>04</span>Bridal Journey</a>
+        <a href="#praise" class="drawer-link"><span>05</span>Client Praise</a>
+        <a href="#book" class="drawer-link"><span>06</span>Book Appointment</a>
+      </nav>
+      <div class="drawer-meta">
+        <a href="tel:+919931710150" class="drawer-contact">+91 99317 10150</a>
+        <p>Mon 10:00 AM – 9:00 PM &middot; Tue–Sun 10:00 AM – 8:30 PM</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-bridal.jpg"
+          alt="South Asian bride wearing warm antique bronze silk saree with luminous airbrush HD bridal makeup"
+          class="hero-img"
+          id="heroImg"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-eyebrow reveal-hero">
+          <span class="hairline" aria-hidden="true"></span>
+          <span>Plot 915 &middot; Bari Co-operative Colony &middot; Bokaro Steel City</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          <span class="mask-line"><span class="mask-inner">Timeless</span></span>
+          <span class="mask-line"><span class="mask-inner"><em>Bronze</em> Grace</span></span>
+          <span class="mask-line"><span class="mask-inner">for Your Day.</span></span>
+        </h1>
+
+        <p class="hero-lead reveal-hero">
+          Bokaro’s 4.9-star women’s beauty parlour &amp; bridal studio — crafting luminous airbrush HD bridal artistry, engagement glamour, and restorative skin rituals since 2021.
+        </p>
+
+        <div class="hero-actions reveal-hero">
+          <a href="#book" class="btn btn-primary magnetic" id="heroBookBtn">
+            <span>Reserve Bridal Date</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#lookbook" class="btn btn-ghost" id="heroLookbookBtn">Explore Lookbook</a>
+        </div>
+
+        <div class="hero-metrics reveal-hero">
+          <div class="hero-metric">
+            <span class="metric-value">4.9</span>
+            <span class="metric-label">Google &amp; Justdial Rating</span>
+          </div>
+          <span class="metric-divider" aria-hidden="true"></span>
+          <div class="hero-metric">
+            <span class="metric-value">273+</span>
+            <span class="metric-label">Client Reviews</span>
+          </div>
+          <span class="metric-divider" aria-hidden="true"></span>
+          <div class="hero-metric">
+            <span class="metric-value">Est. 2021</span>
+            <span class="metric-label">Marafari, Bokaro</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#atelier" class="scroll-cue" id="scrollCue" aria-label="Scroll to Atelier section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- ==================== MARQUEE RIBBON ==================== -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Airbrush HD Bridal Makeup</span>
+        <span class="dot">&diams;</span>
+        <span>Pre-Bridal Skin Rituals</span>
+        <span class="dot">&diams;</span>
+        <span>Engagement &amp; Reception Glam</span>
+        <span class="dot">&diams;</span>
+        <span>Bridal Hair Artistry</span>
+        <span class="dot">&diams;</span>
+        <span>Precision Cuts &amp; Straightening</span>
+        <span class="dot">&diams;</span>
+        <span>Manicure &amp; Pedicure Lounge</span>
+        <span class="dot">&diams;</span>
+        <span>Airbrush HD Bridal Makeup</span>
+        <span class="dot">&diams;</span>
+        <span>Pre-Bridal Skin Rituals</span>
+        <span class="dot">&diams;</span>
+        <span>Engagement &amp; Reception Glam</span>
+        <span class="dot">&diams;</span>
+        <span>Bridal Hair Artistry</span>
+        <span class="dot">&diams;</span>
+        <span>Precision Cuts &amp; Straightening</span>
+        <span class="dot">&diams;</span>
+        <span>Manicure &amp; Pedicure Lounge</span>
+        <span class="dot">&diams;</span>
+      </div>
+    </div>
+
+    <!-- ==================== ATELIER / STORY (LIGHT) ==================== -->
+    <section class="section section-light" id="atelier">
+      <div class="container">
+        <div class="editorial-intro">
+          <div class="section-label">
+            <span class="hairline hairline-dark" aria-hidden="true"></span>
+            <span>01 &mdash; The Atelier</span>
+          </div>
+
+          <h2 class="manifesto-text" id="manifestoText">
+            Every bride carries her own radiance. We sculpt luminous, camera-ready warmth that feels unmistakably like you from the first ceremony portrait to the final phera.
+          </h2>
+        </div>
+
+        <div class="atelier-grid">
+          <figure class="atelier-arch-frame curtain-reveal">
+            <img
+              src="assets/images/salon-interior.jpg"
+              alt="Intimate luxury interior of The Bronze bridal studio with arched antique bronze mirrors and champagne velvet chairs"
+              decoding="async"
+            />
+          </figure>
+
+          <div class="atelier-details">
+            <p class="body-lg fade-up">
+              Nestled in Bari Co-operative Colony, Bokaro Steel City, <strong>The Bronze</strong> was founded in February 2021 with a simple promise: hygienic luxury, unhurried personal attention, and finishes refined enough for daylight ceremonies and midnight receptions alike.
+            </p>
+            <p class="body-muted fade-up">
+              Known across Marafari, Sector 4, and Bokaro for warm hospitality and dependable scheduling—even for last-minute wedding requests—our artists pair skin-first preparation with high-definition makeup techniques tailored to Indian undertones and Jharkhand weather.
+            </p>
+
+            <div class="kpi-grid fade-up">
+              <div class="kpi-item">
+                <span class="kpi-num" data-target="4.9" data-decimals="1">0</span>
+                <span class="kpi-cap">Average rating across Google &amp; Justdial</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-num" data-target="241" data-suffix="+">0</span>
+                <span class="kpi-cap">Verified Google reviews</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-num" data-target="147" data-suffix="+">0</span>
+                <span class="kpi-cap">Bridal looks documented on Justdial</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-num" data-target="5" data-suffix="+ yrs">0</span>
+                <span class="kpi-cap">Serving Bokaro brides &amp; women</span>
+              </div>
+            </div>
+
+            <div class="atelier-meta-card fade-up">
+              <div>
+                <span class="meta-heading">Studio Hours</span>
+                <span class="meta-value">Mon 10:00 AM &ndash; 9:00 PM<br/>Tue&ndash;Sun 10:00 AM &ndash; 8:30 PM</span>
+              </div>
+              <div>
+                <span class="meta-heading">Sanctuary Address</span>
+                <span class="meta-value">Plot No. 915, Bari Co-operative Colony<br/>Bokaro Steel City, JH 827012</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HORIZONTAL PINNED LOOKBOOK (DARK) ==================== -->
+    <section class="lookbook-section section-dark" id="lookbook" aria-label="Curated Lookbook">
+      <div class="lookbook-header container">
+        <div>
+          <div class="section-label label-light">
+            <span class="hairline" aria-hidden="true"></span>
+            <span>02 &mdash; Curated Lookbook</span>
+          </div>
+          <h2 class="section-title title-light">Crafted in Warm<br/><em>Bronze &amp; Silk</em></h2>
+        </div>
+
+        <div class="lookbook-status">
+          <p class="lookbook-hint">Scroll to glide through the gallery &middot; Click any look to inspect</p>
+          <div class="lookbook-counter">
+            <span id="lookIndex">01</span>
+            <span class="counter-sep">/</span>
+            <span>06</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lookbook-pin-wrap" id="lookbookPinWrap">
+        <div class="lookbook-track" id="lookbookTrack">
+          <!-- Slide 1 -->
+          <article class="look-card" data-lightbox="0" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/bridal-hd.jpg" alt="Airbrush HD Bridal Makeup with burnished bronze smoky eyes and champagne highlight" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 01</span>
+              <h3>Airbrush HD Bridal</h3>
+              <p>Weightless waterproof radiance, soft bronze eyes &amp; timeless matte spice lips.</p>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="look-card" data-lightbox="1" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/engagement-glam.jpg" alt="Radiant champagne-ivory engagement makeup and sculpted waves" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 02</span>
+              <h3>Engagement Glass-Skin</h3>
+              <p>Candlelit luminosity paired with rose-bronze cheeks and sculpted Hollywood waves.</p>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="look-card" data-lightbox="2" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/hair-artistry.jpg" alt="Sleek textured low bridal bun adorned with fresh jasmine and bronze pin" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 03</span>
+              <h3>Jasmine Low Chignon</h3>
+              <p>Architectural bridal draping, glossy tension &amp; fresh ivory floral finishing.</p>
+            </div>
+          </article>
+
+          <!-- Slide 4 -->
+          <article class="look-card" data-lightbox="3" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/mehndi-nails.jpg" alt="Bridal almond gel manicure with sheer champagne-nude gloss and antique bangles" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 04</span>
+              <h3>Bridal Hands &amp; Nails</h3>
+              <p>Sheer champagne-nude gel extensions, silk hand care &amp; ceremonial polish.</p>
+            </div>
+          </article>
+
+          <!-- Slide 5 -->
+          <article class="look-card look-card-wide" data-lightbox="4" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/makeup-kit.jpg" alt="Editorial vanity with bronze eyeshadow palette, sable brushes, and amber foundation bottles" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 05</span>
+              <h3>Curated Pro Vanity</h3>
+              <p>Sanitized brushes, long-wear formulations &amp; undertones matched to every bride.</p>
+            </div>
+          </article>
+
+          <!-- Slide 6 -->
+          <article class="look-card look-card-wide" data-lightbox="5" data-cursor="View">
+            <div class="look-img-wrap">
+              <img src="assets/images/skincare-ritual.jpg" alt="Pre-bridal botanical skin prep ritual with bronze tray, ceramic bowl, and amber serum" decoding="async" />
+            </div>
+            <div class="look-info">
+              <span class="look-num">Look 06</span>
+              <h3>Pre-Bridal Skin Sanctuary</h3>
+              <p>Detanning, glow facials &amp; calming massages designed before wedding week.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="lookbook-note container">
+        <span>* Visual moodboard &amp; concept gallery matched to The Bronze palette — ready to feature the studio’s own bridal photography on launch.</span>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES & MENU (LIGHT) ==================== -->
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="services-top">
+          <div>
+            <div class="section-label">
+              <span class="hairline hairline-dark" aria-hidden="true"></span>
+              <span>03 &mdash; Service Menu</span>
+            </div>
+            <h2 class="section-title">Tailored Beauty<br/><em>&amp; Bridal Craft</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter services">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true" id="tabAll">All</button>
+            <button class="filter-btn" type="button" data-filter="bridal" role="tab" aria-selected="false" id="tabBridal">Bridal</button>
+            <button class="filter-btn" type="button" data-filter="makeup" role="tab" aria-selected="false" id="tabMakeup">Makeup</button>
+            <button class="filter-btn" type="button" data-filter="hair" role="tab" aria-selected="false" id="tabHair">Hair</button>
+            <button class="filter-btn" type="button" data-filter="skin" role="tab" aria-selected="false" id="tabSkin">Skin &amp; Nails</button>
+          </div>
+        </div>
+
+        <div class="menu-list" id="menuList">
+          <div class="menu-item" data-category="bridal">
+            <div class="menu-main">
+              <h3>Complete Bridal Package</h3>
+              <p>Full wedding-day transformation: skin prep, Airbrush HD or Signature bridal makeup, hairstyling, jewelry setting &amp; dupatta draping.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">Custom Quote</span>
+              <button class="menu-book" type="button" data-service="Complete Bridal Package">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="bridal">
+            <div class="menu-main">
+              <h3>Pre-Bridal Ritual Suite</h3>
+              <p>Curated multi-week calendar covering detanning, brightening facials, manicure, pedicure, full body waxing &amp; scalp nourishment.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">Custom Quote</span>
+              <button class="menu-book" type="button" data-service="Pre-Bridal Ritual Suite">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="bridal makeup">
+            <div class="menu-main">
+              <h3>Engagement &amp; Reception Makeup</h3>
+              <p>Soft luminous HD or camera-ready sculpted glamour styled to harmonize with lehenga embroidery, lighting, and evening photography.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">Custom Quote</span>
+              <button class="menu-book" type="button" data-service="Engagement & Reception Makeup">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="makeup">
+            <div class="menu-main">
+              <h3>Luxe Glam-Up Makeup for Women</h3>
+              <p>Elevated editorial look with multi-dimensional eye work, long-wear luminous base, lashes, and seamless contour for festive events.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">From &#8377;2,400</span>
+              <button class="menu-book" type="button" data-service="Luxe Glam-Up Makeup">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="makeup">
+            <div class="menu-main">
+              <h3>HD Finish Makeup for Women</h3>
+              <p>Natural, crease-resistant HD foundation and soft-focus skin artistry built to hold beautifully under Bokaro wedding lights.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">From &#8377;2,000</span>
+              <button class="menu-book" type="button" data-service="HD Finish Makeup">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="hair">
+            <div class="menu-main">
+              <h3>Precision Hair Cutting &amp; Styling</h3>
+              <p>Tailored layered cuts, blow-dries, silk waves, and traditional bridal updos shaped around face structure and hair texture.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">From &#8377;550</span>
+              <button class="menu-book" type="button" data-service="Hair Cutting & Styling">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="hair">
+            <div class="menu-main">
+              <h3>Mom &amp; Daughter Signature Hair Cut</h3>
+              <p>Shared salon appointment crafted for comfort, gentle styling, and relaxed quality time inside our private ladies’ studio.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">From &#8377;1,000</span>
+              <button class="menu-book" type="button" data-service="Mom & Daughter Hair Cut">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="hair">
+            <div class="menu-main">
+              <h3>Hair Straightening &amp; Smoothing</h3>
+              <p>Frizz-control smoothing and sleek straightening treatments leaving hair mirror-glossy, manageable, and humidity-ready.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">Consultation</span>
+              <button class="menu-book" type="button" data-service="Hair Straightening & Smoothing">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="skin">
+            <div class="menu-main">
+              <h3>Manicure, Pedicure &amp; Nail Care</h3>
+              <p>Hygienic soaking rituals, cuticle detailing, exfoliation, soothing massage, and long-lasting neutral or bridal finishes.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">In-Studio Menu</span>
+              <button class="menu-book" type="button" data-service="Manicure & Pedicure">Enquire &rarr;</button>
+            </div>
+          </div>
+
+          <div class="menu-item" data-category="skin">
+            <div class="menu-main">
+              <h3>Head Massage, Detanning &amp; Body Waxing</h3>
+              <p>Relaxing oil head massages, gentle detan rituals, and hygienic waxing sessions designed for radiant, wedding-ready skin.</p>
+            </div>
+            <div class="menu-side">
+              <span class="menu-price">From &#8377;240</span>
+              <button class="menu-book" type="button" data-service="Head Massage & Skin Care">Enquire &rarr;</button>
+            </div>
+          </div>
+        </div>
+        <p class="menu-footnote">Prices shown reflect indicative starting rates listed publicly for The Bronze, Bokaro; final bridal and package quotes are confirmed during studio consultation.</p>
+      </div>
+    </section>
+
+    <!-- ==================== VISUAL SPLIT FEATURE (DARK) ==================== -->
+    <section class="split-feature section-dark">
+      <div class="split-media curtain-reveal">
+        <img
+          src="assets/images/skincare-ritual.jpg"
+          alt="Luxury skincare ritual tray with antique bronze spatula and amber glass serum on travertine"
+          decoding="async"
+        />
+      </div>
+      <div class="split-copy">
+        <div class="section-label label-light">
+          <span class="hairline" aria-hidden="true"></span>
+          <span>Signature Philosophy</span>
+        </div>
+        <h2 class="section-title title-light">Skin First.<br/><em>Artistry Second.</em></h2>
+        <p class="body-light">
+          Flawless Airbrush HD makeup never starts with foundation — it begins with calm, deeply hydrated skin, spotless studio tools, and a thoughtful conversation about your outfit, jewelry, and lighting.
+        </p>
+        <ul class="feature-points">
+          <li>
+            <strong>Immaculate Hygiene</strong>
+            <span>Fresh applicators, sanitized brushes, and spotless workstations praised in client reviews.</span>
+          </li>
+          <li>
+            <strong>All-Day Comfort</strong>
+            <span>Lightweight, breathable finishes calibrated for long Jharkhand ceremonies and flash photography.</span>
+          </li>
+          <li>
+            <strong>Flexible Appointments</strong>
+            <span>Cooperative scheduling that supports busy bridal families and last-minute occasions.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== BRIDAL JOURNEY TIMELINE (LIGHT) ==================== -->
+    <section class="section section-light" id="journey">
+      <div class="container">
+        <div class="journey-layout">
+          <div class="journey-sticky">
+            <div class="section-label">
+              <span class="hairline hairline-dark" aria-hidden="true"></span>
+              <span>04 &mdash; Bridal Journey</span>
+            </div>
+            <h2 class="section-title">From First Call<br/><em>to Final Veil</em></h2>
+            <p class="body-muted">
+              A calm, four-step ritual designed so every bride stepping out of Bari Co-operative Colony feels poised, unhurried, and luminous.
+            </p>
+            <div class="journey-vanity curtain-reveal">
+              <img src="assets/images/makeup-kit.jpg" alt="Organized luxury makeup brushes and bronze eyeshadow palette on walnut desk" decoding="async" />
+            </div>
+          </div>
+
+          <div class="timeline" id="journeyTimeline">
+            <div class="timeline-rail" aria-hidden="true">
+              <div class="timeline-fill" id="timelineFill"></div>
+            </div>
+
+            <div class="timeline-step fade-up">
+              <span class="step-num">01</span>
+              <div class="step-body">
+                <h3>Date Hold &amp; Style Brief</h3>
+                <p>Share your wedding, haldi, sangeet, or engagement dates on WhatsApp or visit Plot 915. We review your outfits, undertone, and desired finish.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step fade-up">
+              <span class="step-num">02</span>
+              <div class="step-body">
+                <h3>Pre-Bridal Skin &amp; Hair Prep</h3>
+                <p>Four to six weeks ahead, we sequence detanning, glow facials, hair treatments, waxing, and nail care so your natural canvas shines without rushing.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step fade-up">
+              <span class="step-num">03</span>
+              <div class="step-body">
+                <h3>Look Architecture &amp; Timing</h3>
+                <p>We finalize lash style, hair ornaments, floral jasmine placements, and draping schedules so your wedding morning unfolds peacefully.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step fade-up">
+              <span class="step-num">04</span>
+              <div class="step-body">
+                <h3>Wedding Day Radiance</h3>
+                <p>Our senior artists execute your Airbrush HD or Luxe Glam look, complete draping and jewelry setting, and send you off camera-ready for every ritual.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLIENT PRAISE (DARK) ==================== -->
+    <section class="section section-dark" id="praise">
+      <div class="container">
+        <div class="praise-header">
+          <div>
+            <div class="section-label label-light">
+              <span class="hairline" aria-hidden="true"></span>
+              <span>05 &mdash; Verified Voices</span>
+            </div>
+            <h2 class="section-title title-light">Loved Across<br/><em>Bokaro Steel City</em></h2>
+          </div>
+
+          <div class="rating-lockup">
+            <span class="rating-big">4.9</span>
+            <div class="rating-meta">
+              <div class="stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span>241 Google &middot; 273 Justdial Ratings</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="praise-grid">
+          <blockquote class="praise-card fade-up">
+            <p class="praise-quote">“Best bridal studio in Bokaro — I had my first appointment here and got an awesome Airbrush HD bridal makeup look.”</p>
+            <footer>
+              <span class="praise-source">Airbrush HD Bridal Client</span>
+              <span class="praise-platform">Verified Justdial Review</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="praise-card fade-up">
+            <p class="praise-quote">“I visited for engagement makeup and it was awesome. I got the perfect look and everyone gave me compliments. Best salon in Bokaro Steel City.”</p>
+            <footer>
+              <span class="praise-source">Engagement Makeup Client</span>
+              <span class="praise-platform">Verified Justdial Review</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="praise-card fade-up">
+            <p class="praise-quote">“Clean and hygienic studio with friendly, cooperative staff who happily accommodate last-minute appointments at fair prices.”</p>
+            <footer>
+              <span class="praise-source">Studio Guest Summary</span>
+              <span class="praise-platform">Justdial &amp; Google Reviews</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOKING & LOCATION (LIGHT) ==================== -->
+    <section class="section section-light" id="book">
+      <div class="container">
+        <div class="book-grid">
+          <div class="book-info">
+            <div class="section-label">
+              <span class="hairline hairline-dark" aria-hidden="true"></span>
+              <span>06 &mdash; Reserve Your Chair</span>
+            </div>
+            <h2 class="section-title">Book Your<br/><em>Appointment</em></h2>
+            <p class="body-muted">
+              Peak Bokaro wedding dates fill weeks ahead. Send your preferred date and service below to open an instant WhatsApp booking message directly with our studio desk.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-label">Phone &amp; WhatsApp</span>
+                <a href="tel:+919931710150" class="contact-value">+91 99317 10150</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Studio Address</span>
+                <span class="contact-value">Plot No. 915, Bari Co-operative Colony<br/>Marafari, Bokaro Steel City, Jharkhand 827012</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Opening Hours</span>
+                <span class="contact-value">Monday: 10:00 AM &ndash; 9:00 PM<br/>Tue&ndash;Sun: 10:00 AM &ndash; 8:30 PM</span>
+              </div>
+            </div>
+
+            <div class="direct-links">
+              <a
+                href="https://wa.me/919931710150?text=Hello%20The%20Bronze%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark"
+                id="directWhatsappBtn"
+              >Chat on WhatsApp</a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=The+Bronze+Women+Beauty+Parlour+Plot+915+Bari+Co-operative+Colony+Bokaro+Steel+City"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-dark"
+                id="directionsBtn"
+              >Get Directions</a>
+            </div>
+          </div>
+
+          <div class="book-form-wrap">
+            <form class="book-form" id="bookingForm" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="clientName">Your Name</label>
+                  <input type="text" id="clientName" name="clientName" placeholder="e.g. Ananya Kumari" required />
+                </div>
+                <div class="field">
+                  <label for="clientPhone">Phone Number</label>
+                  <input type="tel" id="clientPhone" name="clientPhone" placeholder="+91 98XXX XXXXX" required />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="serviceSelect">Service / Package</label>
+                  <select id="serviceSelect" name="serviceSelect">
+                    <option value="Complete Bridal Package">Complete Bridal Package</option>
+                    <option value="Pre-Bridal Ritual Suite">Pre-Bridal Ritual Suite</option>
+                    <option value="Engagement & Reception Makeup">Engagement &amp; Reception Makeup</option>
+                    <option value="Luxe Glam-Up Makeup">Luxe Glam-Up Makeup (From ₹2,400)</option>
+                    <option value="HD Finish Makeup">HD Finish Makeup (From ₹2,000)</option>
+                    <option value="Hair Cutting & Styling">Hair Cutting &amp; Styling (From ₹550)</option>
+                    <option value="Mom & Daughter Hair Cut">Mom &amp; Daughter Hair Cut (From ₹1,000)</option>
+                    <option value="Hair Straightening & Smoothing">Hair Straightening &amp; Smoothing</option>
+                    <option value="Manicure & Pedicure">Manicure &amp; Pedicure</option>
+                    <option value="Head Massage & Skin Care">Head Massage &amp; Skin Care (From ₹240)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="eventDate">Preferred Date</label>
+                  <input type="date" id="eventDate" name="eventDate" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="eventNotes">Event Details or Questions</label>
+                <textarea id="eventNotes" name="eventNotes" rows="3" placeholder="Tell us about your ceremony time, bridal outfit tones, or group bookings..."></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert"></p>
+
+              <button type="submit" class="btn btn-primary btn-full magnetic" id="submitBookingBtn">
+                <span>Send Enquiry via WhatsApp</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <div class="booking-confirm" id="bookingConfirm" hidden>
+                <p class="confirm-title">Booking message ready</p>
+                <p class="confirm-text" id="confirmPreview"></p>
+                <div class="confirm-actions">
+                  <a id="confirmWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-dark">Open WhatsApp</a>
+                  <button type="button" id="copyMsgBtn" class="btn btn-outline-dark">Copy Details</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer section-dark">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span class="brand-text">
+              <span class="brand-name">The Bronze</span>
+              <span class="brand-sub">Women's Beauty Parlour &amp; Bridal Studio</span>
+            </span>
+          </div>
+          <p class="footer-blurb">
+            Refined bridal artistry, hair care, and skin rituals crafted in the heart of Bari Co-operative Colony, Bokaro Steel City since 2021.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Navigate</h4>
+          <a href="#atelier">The Atelier</a>
+          <a href="#lookbook">Lookbook</a>
+          <a href="#services">Service Menu</a>
+          <a href="#journey">Bridal Journey</a>
+          <a href="#praise">Client Reviews</a>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Visit</h4>
+          <p>Plot No. 915<br/>Bari Co-operative Colony<br/>Bokaro Steel City, JH 827012</p>
+          <a href="tel:+919931710150">+91 99317 10150</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">THE BRONZE</div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> The Bronze Women’s Beauty Parlour &amp; Bridal Studio, Bokaro.</span>
+        <span>Editorial Concept Showcase</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Lookbook image viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous look">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption>
+        <span id="lightboxTag"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next look">&#8250;</button>
+  </div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
