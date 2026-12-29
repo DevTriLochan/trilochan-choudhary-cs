@@ -27,6 +27,7 @@
       <a href="#skills-stage" id="nav-skills">Skills</a>
       <a href="#education" id="nav-education">Education</a>
       <a href="#philosophy" id="nav-philosophy">Experience</a>
+      <a href="#work" id="nav-work">Work</a>
       <a href="#contact" id="nav-contact" class="nav-cta">Connect</a>
     </nav>
   </header>
@@ -385,6 +386,50 @@ ORDER BY m.score DESC;</code></pre>
             </div>
           </article>
 
+          <!-- Bubble 7: Web Development -->
+          <article class="skill-bubble-item" data-index="6" data-name="Web Dev" style="--orb-hi: #d8b4fe; --orb-mid: #7e22ce; --orb-deep: #3b0764; --canvas-bg: radial-gradient(circle at 28% 22%, #9333ea 0%, #6b21a8 52%, #2e084c 100%);" id="skill-webdev">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="6" aria-label="Jump to Web Development & UI Design">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+                </span>
+                <span class="bubble-short">Web Dev</span>
+                <span class="bubble-num">07</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">07 / 07</span>
+                  <span class="meta-tag">HTML · CSS · JavaScript · GSAP</span>
+                </div>
+                <h2 class="content-title">Web Development &amp; UI Design</h2>
+                <p class="content-desc">
+                  Designing and shipping fast, responsive, mobile-friendly websites for schools, clinics, banquet halls, and local businesses—deployed on Vercel with clean layouts and smooth GSAP animations.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>What I Build</h3>
+                    <ul>
+                      <li>Responsive business &amp; portfolio websites (mobile-first)</li>
+                      <li>Interactive scroll animations with GSAP ScrollTrigger</li>
+                      <li>WhatsApp inquiry integration, forms &amp; custom domains</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Web Stack</h3>
+                    <pre><code>Frontend : HTML5 · CSS3 · Modern JS
+Motion   : GSAP · ScrollTrigger
+Hosting  : GitHub · Vercel · Custom Domain</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
         </div>
 
         <!-- Refined Floating Skill Rail (Right Flank) -->
@@ -413,13 +458,17 @@ ORDER BY m.score DESC;</code></pre>
             <span class="rail-label">Core Java</span>
             <span class="rail-dot"></span>
           </button>
+          <button type="button" class="rail-item" data-target="6" aria-label="Web Development" id="dot-6">
+            <span class="rail-label">Web Dev</span>
+            <span class="rail-dot"></span>
+          </button>
         </nav>
 
         <!-- Clean Pill Counter -->
         <div class="stage-counter" id="stage-counter">
           <span class="counter-current" id="counter-current">00</span>
           <span class="counter-sep">/</span>
-          <span class="counter-total">06</span>
+          <span class="counter-total">07</span>
         </div>
       </div>
     </section>
@@ -656,6 +705,74 @@ ORDER BY m.score DESC;</code></pre>
             <span class="stat-number">B.Ed</span>
             <span class="stat-label">2024–2026 (Appearing)</span>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Work / Demo Work Showcase -->
+    <section class="work-section" id="work" aria-label="My Work and Demo Websites">
+      <div class="parallax-layer work-watermark" data-speed="0.12" aria-hidden="true">WORK</div>
+      <div class="section-container">
+        <div class="work-header">
+          <p class="section-eyebrow">My Work · Live Demos</p>
+          <h2 class="section-title">Websites built &amp; shipped live.</h2>
+          <p class="section-lead">
+            Real portfolio and local-business demo websites designed for fast loading, clean mobile layouts, and smooth user journeys.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <!-- Card 1: Personal Portfolio -->
+          <a href="https://www.devtrilochan.in/" target="_blank" rel="noopener noreferrer" class="work-card" style="--work-accent: #0f766e;" id="work-portfolio">
+            <div class="work-card-top">
+              <span class="work-index">01</span>
+              <span class="work-tag">Portfolio</span>
+            </div>
+            <h3 class="work-title">Trilochan Choudhary CS Portfolio</h3>
+            <p class="work-desc">
+              Interactive Computer Science educator &amp; web developer portfolio with GSAP ScrollTrigger bubbles, education roadmap, and working Web3Forms contact form.
+            </p>
+            <span class="work-link">Visit Live Site <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <!-- Card 2: Hall Of Knots Banquet Hall -->
+          <a href="/banquet" target="_blank" rel="noopener noreferrer" class="work-card" style="--work-accent: #7a1e3a;" id="work-banquet">
+            <div class="work-card-top">
+              <span class="work-index">02</span>
+              <span class="work-tag">Hospitality</span>
+            </div>
+            <h3 class="work-title">Hall Of Knots — Banquet Hall</h3>
+            <p class="work-desc">
+              Premium wedding &amp; banquet hall demo website for Chas, Bokaro (NH-32) featuring celebrations showcase and WhatsApp date-availability inquiry.
+            </p>
+            <span class="work-link">Open Live Demo <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <!-- Card 3: Sanjeev Netralaya Eye Clinic -->
+          <a href="/clinic" target="_blank" rel="noopener noreferrer" class="work-card" style="--work-accent: #1d4ed8;" id="work-clinic">
+            <div class="work-card-top">
+              <span class="work-index">03</span>
+              <span class="work-tag">Healthcare</span>
+            </div>
+            <h3 class="work-title">Sanjeev Netralaya — Eye Clinic</h3>
+            <p class="work-desc">
+              Modern, trustworthy eye clinic demo website for Bokaro Steel City highlighting eye-care services, doctor profile, and easy patient appointment access.
+            </p>
+            <span class="work-link">Open Live Demo <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <!-- Card 4: Future Point Chemistry Classes -->
+          <a href="/chemistry" target="_blank" rel="noopener noreferrer" class="work-card" style="--work-accent: #c2410c;" id="work-chemistry">
+            <div class="work-card-top">
+              <span class="work-index">04</span>
+              <span class="work-tag">Education</span>
+            </div>
+            <h3 class="work-title">Future Point Chemistry Classes</h3>
+            <p class="work-desc">
+              Coaching institute demo website tailored for chemistry students—clear course highlights, results-focused layout, and quick inquiry flow.
+            </p>
+            <span class="work-link">Open Live Demo <span aria-hidden="true">↗</span></span>
+          </a>
         </div>
       </div>
     </section>
