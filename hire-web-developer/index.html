@@ -2,131 +2,544 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Hire Freelance Web Developer in Jharkhand | Trilochan Choudhary</title>
-  <meta name="description" content="Hire Trilochan Choudhary, a freelance web developer building fast, responsive and SEO-friendly websites with HTML, CSS, JavaScript and GSAP in Bokaro & Jharkhand." />
-  <meta name="keywords" content="freelance web developer in Jharkhand, hire web developer, website development services, portfolio website developer, landing page designer, remote web developer India, web developer Bokaro" />
+  <meta name="description" content="Hire Trilochan Choudhary, a freelance web developer building fast, responsive and SEO-friendly websites with HTML, CSS, JavaScript, GSAP and Three.js in Bokaro & Jharkhand." />
+  <meta name="keywords" content="freelance web developer in Jharkhand, hire web developer, website development services, landing page designer, remote web developer India, web developer Bokaro" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.devtrilochan.in/hire-web-developer" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.devtrilochan.in/hire-web-developer" />
   <meta property="og:title" content="Hire Freelance Web Developer in Jharkhand | Trilochan Choudhary" />
-  <meta property="og:description" content="Fast, responsive, SEO-friendly websites built with HTML, CSS, JavaScript and GSAP ScrollTrigger. View selected work & contact directly." />
+  <meta property="og:description" content="Fast, responsive, SEO-friendly websites built with HTML, CSS, JavaScript, GSAP and Three.js. View live work & contact directly." />
   <meta property="og:image" content="https://gvy5hycpll3heebn.public.blob.vercel-storage.com/portfolio/hero-portrait.jpg" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231a1917'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='26' font-weight='600' fill='%23f4f1ea' text-anchor='middle'%3ETC%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230A0A0C'/%3E%3Ctext x='32' y='40' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%2314b8a6' text-anchor='middle'%3ETC%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/seo-pages.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #0A0A0C;
+      --white: #FFFFFF;
+      --teal: #14B8A6;
+      --teal-deep: #0F766E;
+      --teal-dark: #0A4A45;
+      --mint: #B7EBE4;
+      --grey: #A1A1AA;
+      --grey-dark: #52525B;
+      --pad: clamp(18px, 4vw, 56px);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Archivo', system-ui, -apple-system, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+    ::selection { background: var(--teal); color: var(--black); }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    #three-bg { z-index: 1 !important; opacity: 0.58 !important; }
+    main, footer { position: relative; z-index: 3; }
+
+    /* Floating Pill Nav */
+    header {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      z-index: 200;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      pointer-events: none;
+    }
+    header > * { pointer-events: auto; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      color: var(--black);
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-weight: 800;
+      font-size: 14px;
+      box-shadow: 0 4px 0 rgba(0,0,0,0.28);
+      transition: transform 0.2s ease;
+      min-height: 44px;
+    }
+    .pill:hover { transform: translateY(-2px); }
+    .pill-teal {
+      background: var(--teal);
+      color: var(--black);
+      box-shadow: 0 4px 0 var(--teal-dark);
+    }
+    .nav-group { display: flex; gap: 8px; align-items: center; }
+    .nav-links { padding: 5px 8px; display: inline-flex; gap: 4px; }
+    .nav-links a {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: var(--black);
+      color: var(--teal);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 15px 28px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      min-height: 52px;
+    }
+    .btn-teal { background: var(--teal); color: var(--black); box-shadow: -5px 6px 0 var(--teal-dark); }
+    .btn-teal:hover { transform: translate(-2px, -3px); box-shadow: -8px 10px 0 var(--teal-dark); }
+    .btn-outline { background: transparent; color: var(--white); border: 2px solid var(--white); box-shadow: -5px 6px 0 rgba(255,255,255,0.28); }
+    .btn-outline:hover { transform: translate(-2px, -3px); box-shadow: -8px 10px 0 rgba(255,255,255,0.28); }
+    .btn-black { background: var(--black); color: var(--white); box-shadow: -5px 6px 0 var(--mint); }
+    .btn-black:hover { transform: translate(-2px, -3px); box-shadow: -8px 10px 0 var(--mint); }
+
+    h1, h2, h3 { letter-spacing: -0.04em; line-height: 0.96; font-weight: 900; }
+    .extrude-teal { text-shadow: -0.035em 0.035em 0 var(--teal-deep), -0.07em 0.07em 0 var(--teal-dark); }
+    .extrude-mint { text-shadow: -0.035em 0.035em 0 var(--mint); }
+
+    .sec { position: relative; padding: clamp(68px, 10vh, 110px) var(--pad); }
+    .dark { background: rgba(10, 10, 12, 0.92); color: var(--white); }
+    .light { background: var(--white); color: var(--black); }
+    .inner { width: min(1180px, 100%); margin: 0 auto; }
+
+    /* Hero */
+    #hero {
+      min-height: 92svh;
+      padding-top: 108px;
+      padding-bottom: 64px;
+      display: flex;
+      align-items: center;
+      background: transparent;
+      overflow: hidden;
+    }
+    .hero-copy { max-width: 680px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin-bottom: 18px;
+    }
+    .hero-name { font-size: clamp(2.8rem, 7.6vw, 6.4rem); line-height: 0.9; margin-bottom: 20px; }
+    .hero-sub { color: #d4d4d8; font-size: clamp(16.5px, 1.45vw, 20px); font-weight: 500; line-height: 1.5; max-width: 56ch; margin-bottom: 30px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+    .stat-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .stat-pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.06);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .stat-pill b { color: var(--teal); }
+
+    .sec-h { font-size: clamp(2.2rem, 5.2vw, 4.3rem); margin-bottom: 14px; }
+    .sec-lead { font-size: clamp(16px, 1.3vw, 19px); max-width: 60ch; margin-bottom: 38px; }
+    .light .sec-lead { color: var(--grey-dark); }
+    .dark .sec-lead { color: #d4d4d8; }
+
+    /* 3D Interactive Work Showcase Grid */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      perspective: 1200px;
+    }
+    .work-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: 22px;
+      background: var(--black);
+      color: var(--white);
+      border: 2.5px solid var(--black);
+      box-shadow: -8px 10px 0 var(--mint);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, box-shadow 0.2s ease;
+      will-change: transform;
+    }
+    .work-card:hover {
+      box-shadow: -12px 14px 0 var(--teal);
+    }
+    .work-glare {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 50%, rgba(20, 184, 166, 0.22), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      z-index: 4;
+    }
+    .work-card:hover .work-glare { opacity: 1; }
+    .work-shot {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #18181b;
+      border-bottom: 2px solid rgba(255,255,255,0.12);
+    }
+    .work-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.55s ease;
+    }
+    .work-card:hover .work-shot img { transform: scale(1.06); }
+    .work-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(10, 10, 12, 0.86);
+      border: 1.5px solid var(--teal);
+      color: var(--teal);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      z-index: 2;
+      transform: translateZ(26px);
+    }
+    .work-body {
+      padding: 20px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      transform: translateZ(22px);
+    }
+    .work-body h3 { font-size: 22px; margin-bottom: 6px; color: var(--white); }
+    .work-body p { font-size: 14.5px; color: #a1a1aa; line-height: 1.5; margin-bottom: 16px; }
+    .work-cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .work-card:hover .work-cta { text-decoration: underline; }
+
+    /* Services Grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .card {
+      border-radius: 22px;
+      padding: 28px 26px;
+      border: 2.5px solid var(--teal);
+      background: #141418;
+      color: var(--white);
+      box-shadow: -7px 8px 0 var(--teal-dark);
+      transition: transform 0.2s ease;
+    }
+    .card:hover { transform: translate(-2px, -4px); }
+    .card .badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: var(--black);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 26px; margin-bottom: 8px; }
+    .card p { font-size: 15.5px; color: #d4d4d8; line-height: 1.55; }
+
+    /* Tech Stack Chips */
+    .chips { display: flex; flex-wrap: wrap; gap: 12px; }
+    .chip {
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 15px;
+      border: 2px solid var(--black);
+      background: var(--white);
+      color: var(--black);
+      box-shadow: 0 5px 0 var(--black);
+    }
+    .chip.hl { background: var(--teal); color: var(--black); }
+
+    /* Closing CTA */
+    .cta-card {
+      border-radius: 28px;
+      padding: clamp(32px, 5vw, 56px);
+      background: var(--teal);
+      color: var(--black);
+      border: 3px solid var(--black);
+      box-shadow: -10px 12px 0 var(--teal-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 56px;
+    }
+    .cta-card h2 { font-size: clamp(28px, 4vw, 48px); max-width: 14ch; }
+    .cta-card p { font-size: 17px; font-weight: 600; max-width: 44ch; margin-top: 10px; }
+
+    footer {
+      background: var(--black);
+      color: var(--grey);
+      padding: 36px var(--pad);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      text-align: center;
+      font-size: 14px;
+    }
+    .flinks { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-bottom: 12px; }
+    .flinks a { color: var(--white); font-weight: 700; border-bottom: 2px solid var(--teal); padding-bottom: 2px; }
+    .flinks a:hover { color: var(--teal); }
+
+    @media (max-width: 1024px) {
+      .works-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      #hero { min-height: auto; padding-top: 96px; padding-bottom: 56px; }
+      .works-grid, .grid-2 { grid-template-columns: 1fr; }
+      .cta-card { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
 </head>
 <body data-scene="code">
   <header>
-    <div class="wrap nav">
-      <a href="/" class="brand"><span class="mark">TC</span><span>Trilochan Choudhary</span></a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/website-designer-bokaro" class="hide-sm">Web Design</a>
-        <a href="/hire-web-developer" class="active hide-sm">Hire Dev</a>
-        <a href="/computer-teacher-bokaro" class="hide-sm">CS Teacher</a>
-        <a href="/" class="hide-sm">← Portfolio</a>
-        <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="nav-cta">Hire Me</a>
+    <a href="/" class="pill">TC · Trilochan</a>
+    <div class="nav-group">
+      <nav class="pill nav-links" aria-label="Primary">
+        <a href="/website-designer-bokaro">Web Design</a>
+        <a href="/hire-web-developer" class="active">Hire Dev</a>
+        <a href="/computer-teacher-bokaro">CS Teacher</a>
+        <a href="/">← Home</a>
       </nav>
+      <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="pill pill-teal">Hire Me</a>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="hero">
-      <div class="hero-inner">
-        <span class="status-pill"><span class="status-dot"></span>Available for Freelance · Jharkhand &amp; Remote</span>
-        <h1>Hire a Web Developer Who Builds <em>Fast, Modern</em> Websites</h1>
-        <p class="lead">I am Trilochan Choudhary, a web developer and computer teacher based in Bokaro, Jharkhand. I build responsive, animated and SEO-ready websites for local businesses, institutes and professionals.</p>
-        <div class="btns">
-          <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="btn btn-dark">Chat on WhatsApp</a>
-          <a href="mailto:trilochanchoudhary1@gmail.com" class="btn btn-line">Send an Email</a>
+  <main>
+    <!-- HERO (Dark + 3D Code Laptop & API Nodes) -->
+    <section id="hero" class="sec">
+      <div class="inner hero-copy">
+        <span class="eyebrow">● Freelance Web Developer · Jharkhand &amp; Remote</span>
+        <h1 class="hero-name extrude-teal">Build Fast.<br />Rank High.<br />Get Leads.</h1>
+        <p class="hero-sub">I am <strong>Trilochan Choudhary</strong>, a freelance web developer in Bokaro, Jharkhand. I craft responsive, animated and SEO-ready websites using HTML, CSS, JavaScript, GSAP and Three.js.</p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="btn btn-teal">Chat on WhatsApp</a>
+          <a href="#live-work" class="btn btn-outline">See Live Work ↓</a>
         </div>
-        <div class="stats">
-          <div class="stat"><div class="stat-val">8.69</div><div class="stat-lbl">MCA CGPA</div></div>
-          <div class="stat"><div class="stat-val">5+</div><div class="stat-lbl">Shipped Sites</div></div>
-          <div class="stat"><div class="stat-val">GSAP</div><div class="stat-lbl">&amp; Three.js</div></div>
+        <div class="stat-pills">
+          <span class="stat-pill"><b>6</b> Live Websites</span>
+          <span class="stat-pill"><b>GSAP</b> + Three.js</span>
+          <span class="stat-pill"><b>MCA</b> 8.69 CGPA</span>
+          <span class="stat-pill"><b>SEO</b> Ready</span>
         </div>
       </div>
-    </div>
+    </section>
 
-    <section>
-      <div class="section-head">
-        <span class="eyebrow">01 · Services</span>
-        <h2>What I Can Build for You</h2>
-      </div>
-      <div class="grid">
-        <div class="card"><span class="card-icon">01</span><h3>Business Websites</h3><p>Complete websites for coaching institutes, schools, clinics, banquet halls, salons, gyms and restaurants with WhatsApp enquiry &amp; Google Maps.</p></div>
-        <div class="card"><span class="card-icon">02</span><h3>Portfolio Websites</h3><p>Personal portfolio websites for professionals, teachers, freelancers and creators who want to present their work and get hired.</p></div>
-        <div class="card"><span class="card-icon">03</span><h3>Landing Pages</h3><p>Focused pages for admissions, appointments, bookings, offers and campaigns, designed around one clear action.</p></div>
-        <div class="card"><span class="card-icon">04</span><h3>Website Redesign</h3><p>Rebuild outdated or slow websites with modern design, clearer content and better mobile experience.</p></div>
+    <!-- LIVE WORKS (Crisp White Section + 3D Interactive Screenshot Cards) -->
+    <section id="live-work" class="sec light">
+      <div class="inner">
+        <span class="eyebrow" style="color:var(--teal-deep);">01 · Proof of Work</span>
+        <h2 class="sec-h extrude-mint">Live Websites &amp; Demos</h2>
+        <p class="sec-lead">Move your mouse over any card for 3D tilt depth — click to explore the live deployed website.</p>
+
+        <div class="works-grid">
+          <a class="work-card js-tilt" href="/bronze" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">BRIDAL STUDIO</span>
+              <img src="/assets/previews/bronze.jpg" alt="The Bronze Bridal Studio website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>The Bronze</h3>
+              <p>Editorial GSAP + ScrollTrigger website for a beauty parlour &amp; bridal studio in Bokaro.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+
+          <a class="work-card js-tilt" href="/chicken-mafia" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">RESTAURANT</span>
+              <img src="/assets/previews/chicken-mafia.jpg" alt="Chicken Mafia Grillhouse website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Chicken Mafia</h3>
+              <p>Smoky grillhouse website with direct WhatsApp ordering for Sector 4, Bokaro.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+
+          <a class="work-card js-tilt" href="/banquet" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">BANQUET HALL</span>
+              <img src="/assets/previews/banquet.jpg" alt="Hall Of Knots Banquet Hall website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Hall Of Knots</h3>
+              <p>Premium wedding venue website with celebration categories &amp; date enquiry.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+
+          <a class="work-card js-tilt" href="/clinic" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">EYE CLINIC</span>
+              <img src="/assets/previews/clinic.jpg" alt="Sanjeev Netralaya Eye Clinic website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Sanjeev Netralaya</h3>
+              <p>Clean healthcare website with treatments, doctor info &amp; appointment enquiry.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+
+          <a class="work-card js-tilt" href="/chemistry" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">COACHING</span>
+              <img src="/assets/previews/chemistry.jpg" alt="Future Point Chemistry Classes website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Future Point</h3>
+              <p>Coaching institute website featuring course sections &amp; demo-class booking.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+
+          <a class="work-card js-tilt" href="/" target="_blank" rel="noopener noreferrer">
+            <div class="work-glare"></div>
+            <div class="work-shot">
+              <span class="work-tag">INTERACTIVE</span>
+              <img src="/assets/previews/portfolio.jpg" alt="Trilochan Choudhary main website preview" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>DevTrilochan.in</h3>
+              <p>Scroll-driven GSAP skill bubbles, animated roadmap &amp; live contact integration.</p>
+              <span class="work-cta">Open Live Site ↗</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section>
-      <div class="section-head">
-        <span class="eyebrow">02 · Stack</span>
-        <h2>Skills &amp; Tech Stack</h2>
-      </div>
-      <ul class="clean">
-        <li>HTML5 &amp; semantic page structure</li>
-        <li>CSS3 &amp; responsive mobile-first design</li>
-        <li>JavaScript (ES6+)</li>
-        <li>GSAP, ScrollTrigger &amp; Three.js animations</li>
-        <li>Technical SEO: meta tags, canonical, sitemap, robots.txt</li>
-        <li>WhatsApp enquiry &amp; booking flows</li>
-        <li>Vercel &amp; GitHub deployment</li>
-        <li>Core Java, SQL &amp; Python background</li>
-      </ul>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <span class="eyebrow">03 · Proof of Work</span>
-        <h2>Selected Live Work</h2>
-      </div>
-      <div class="grid">
-        <div class="card"><span class="card-icon">TB</span><h3>The Bronze — Bridal Studio</h3><p>Editorial GSAP + ScrollTrigger website for a beauty parlour &amp; bridal studio in Bokaro.</p><a class="demo-link" href="/bronze" target="_blank">View Live ↗</a></div>
-        <div class="card"><span class="card-icon">CM</span><h3>Chicken Mafia — Grillhouse</h3><p>Smoky grillhouse &amp; direct WhatsApp ordering website for Sector 4, Bokaro.</p><a class="demo-link" href="/chicken-mafia" target="_blank">View Live ↗</a></div>
-        <div class="card"><span class="card-icon">HK</span><h3>Hall Of Knots — Banquet Hall</h3><p>Premium wedding venue demo with celebration categories &amp; date enquiry.</p><a class="demo-link" href="/banquet" target="_blank">View Live ↗</a></div>
-        <div class="card"><span class="card-icon">FP</span><h3>Sanjeev Netralaya &amp; Future Point</h3><p>Eye clinic and chemistry coaching institute demo websites.</p><div style="display:flex;gap:1.1rem;margin-top:auto;"><a class="demo-link" href="/clinic" target="_blank">Clinic ↗</a><a class="demo-link" href="/chemistry" target="_blank">Coaching ↗</a></div></div>
+    <!-- SERVICES (Dark Section) -->
+    <section class="sec dark">
+      <div class="inner">
+        <span class="eyebrow">02 · Services</span>
+        <h2 class="sec-h extrude-teal">What I Can Build for You</h2>
+        <div class="grid-2" style="margin-top:26px;">
+          <div class="card"><span class="badge">01</span><h3>Business Websites</h3><p>Complete websites for coaching institutes, schools, clinics, banquet halls, salons, gyms &amp; restaurants with WhatsApp enquiry and Google Maps.</p></div>
+          <div class="card"><span class="badge">02</span><h3>Personal Websites</h3><p>Custom websites for professionals, teachers, freelancers and creators who want to present their work and get hired.</p></div>
+          <div class="card"><span class="badge">03</span><h3>Landing Pages</h3><p>High-converting pages for admissions, appointments, bookings, offers and campaigns designed around one clear action.</p></div>
+          <div class="card"><span class="badge">04</span><h3>Website Redesign</h3><p>Rebuild outdated or slow websites with modern 3D/GSAP motion, clearer content and a sharp mobile-first experience.</p></div>
+        </div>
       </div>
     </section>
 
-    <section>
-      <div class="section-head">
-        <span class="eyebrow">04 · Credentials</span>
-        <h2>Qualifications</h2>
-        <p class="lead"><strong>Master of Computer Applications (MCA)</strong> — 8.69 CGPA · <strong>Bachelor of Education (B.Ed.)</strong> · <strong>BPSC STET Paper 2</strong> Qualified.</p>
+    <!-- TECH STACK + CTA (Crisp White Section) -->
+    <section class="sec light">
+      <div class="inner">
+        <span class="eyebrow" style="color:var(--teal-deep);">03 · Stack</span>
+        <h2 class="sec-h extrude-mint">Skills &amp; Tech Stack</h2>
+        <p class="sec-lead"><strong>MCA (8.69 CGPA)</strong> · <strong>B.Ed.</strong> · <strong>BPSC STET Paper 2</strong> Qualified.</p>
+        <div class="chips">
+          <span class="chip hl">HTML5</span>
+          <span class="chip hl">CSS3</span>
+          <span class="chip hl">JavaScript (ES6+)</span>
+          <span class="chip hl">GSAP &amp; ScrollTrigger</span>
+          <span class="chip hl">Three.js 3D</span>
+          <span class="chip">Technical SEO</span>
+          <span class="chip">WhatsApp Booking Flows</span>
+          <span class="chip">Vercel &amp; GitHub</span>
+          <span class="chip">Core Java</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Python</span>
+        </div>
+
+        <div class="cta-card">
+          <div>
+            <h2>Have a project in mind?</h2>
+            <p>Tell me what you need — business site, landing page or redesign — and get a clear plan &amp; quote fast.</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="btn btn-black">WhatsApp Now</a>
+            <a href="mailto:trilochanchoudhary1@gmail.com" class="btn btn-outline" style="color:var(--black);border-color:var(--black);box-shadow:-5px 6px 0 rgba(10,10,12,0.25);">Email Me</a>
+          </div>
+        </div>
       </div>
     </section>
-
-    <div class="cta-band">
-      <div>
-        <h2>Have a project in mind?</h2>
-        <p>Tell me what you need — business site, landing page or redesign — and get a clear plan &amp; quote fast.</p>
-      </div>
-      <div class="btns">
-        <a href="https://wa.me/917488622884?text=Hi%20Trilochan%2C%20I%20want%20to%20hire%20you%20for%20a%20web%20development%20project." target="_blank" rel="noopener noreferrer" class="btn btn-dark">Chat on WhatsApp</a>
-        <a href="mailto:trilochanchoudhary1@gmail.com" class="btn btn-line">Email Me</a>
-      </div>
-    </div>
   </main>
 
   <footer>
-    <div class="wrap">
-      <div class="flinks">
-        <a href="/website-designer-bokaro">Website Designer in Bokaro</a>
-        <a href="/hire-web-developer">Hire a Web Developer</a>
-        <a href="/computer-teacher-bokaro">Computer Teacher in Bokaro</a>
-      </div>
-      <p>© 2026 Trilochan Choudhary · GitHub: <a href="https://github.com/DevTriLochan" target="_blank" rel="noopener noreferrer" style="color:var(--ink);">DevTriLochan</a> · LinkedIn: <a href="https://linkedin.com/in/tc0799" target="_blank" rel="noopener noreferrer" style="color:var(--ink);">tc0799</a></p>
+    <div class="flinks">
+      <a href="/website-designer-bokaro">Website Designer in Bokaro</a>
+      <a href="/hire-web-developer">Hire a Web Developer</a>
+      <a href="/computer-teacher-bokaro">Computer Teacher in Bokaro</a>
     </div>
+    <p>© 2026 Trilochan Choudhary · GitHub: <a href="https://github.com/DevTriLochan" target="_blank" rel="noopener noreferrer" style="color:var(--teal);">DevTriLochan</a> · LinkedIn: <a href="https://linkedin.com/in/tc0799" target="_blank" rel="noopener noreferrer" style="color:var(--teal);">tc0799</a></p>
   </footer>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="/assets/seo-3d.js" defer></script>
+  <script>
+    // Enhanced 3D perspective tilt + specular glare for Live Work cards
+    if (window.matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('.js-tilt').forEach((card) => {
+        const glare = card.querySelector('.work-glare');
+        card.addEventListener('pointermove', (e) => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - py) * 14;
+          const ry = (px - 0.5) * 16;
+          card.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-6px)`;
+          if (glare) {
+            glare.style.background = `radial-gradient(circle at ${(px * 100).toFixed(1)}% ${(py * 100).toFixed(1)}%, rgba(20,184,166,0.28), transparent 58%)`;
+          }
+        });
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+  </script>
 </body>
 </html>
