@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trilochan Choudhary — Computer Science Teacher Portfolio</title>
+  <meta name="description" content="Interactive portfolio of Trilochan Choudhary, TGT Computer Science Educator in Bokaro, Jharkhand specializing in Python, PictoBlox, Quarky Robotics, AI, SQL, and Core Java." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231a1917'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='26' font-weight='600' fill='%23f4f1ea' text-anchor='middle'%3ETC%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Navigation -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="brand" id="nav-brand">
+      <span class="brand-mark">TC</span>
+      <span class="brand-name">Trilochan Choudhary</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#skills-stage" id="nav-skills">Skills</a>
+      <a href="#education" id="nav-education">Education</a>
+      <a href="#philosophy" id="nav-philosophy">Experience</a>
+      <a href="#contact" id="nav-contact" class="nav-cta">Connect</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section with Layered Parallax Background -->
+    <section class="hero" id="hero">
+      <div class="parallax-layer parallax-bg-word" data-speed="0.18" aria-hidden="true">COMPUTE</div>
+      <div class="parallax-layer parallax-orb orb-1" data-speed="-0.32" aria-hidden="true"></div>
+      <div class="parallax-layer parallax-orb orb-2" data-speed="0.26" aria-hidden="true"></div>
+      <div class="parallax-layer parallax-orb orb-3" data-speed="-0.18" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">TGT Computer Science Educator · Bokaro, Jharkhand</p>
+          <h1 class="hero-title">
+            Making code, AI &amp; robotics <em>click for every student.</em>
+          </h1>
+          <p class="hero-lead">
+            I’m Trilochan Choudhary—MCA graduate (8.69 CGPA), BPSC STET Paper 2 qualified educator, and TGT Computer teacher bringing Python, PictoBlox, Quarky Robotics, and SQL to life.
+          </p>
+          <div class="hero-actions">
+            <a href="#skills-stage" class="btn btn-primary" id="hero-explore-btn">
+              Scroll to Explore Skills
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost" id="hero-contact-btn">Get in Touch</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-wrap" id="hero-portrait-wrap">
+          <div class="hero-portrait-backdrop" aria-hidden="true"></div>
+          <div class="hero-portrait-frame" id="hero-portrait-frame">
+            <img
+              src="https://gvy5hycpll3heebn.public.blob.vercel-storage.com/portfolio/hero-portrait.jpg"
+              alt="Trilochan Choudhary — Computer Science Educator"
+              class="hero-portrait-img"
+              id="hero-portrait-img"
+              width="864"
+              height="1152"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption class="hero-portrait-caption">
+            <span>Trilochan Choudhary</span>
+            <span class="caption-dot" aria-hidden="true">·</span>
+            <span>TGT CS Educator</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue-line"></span>
+        <span>Scroll down — each skill bubble zooms full screen</span>
+      </div>
+    </section>
+
+    <!-- Pinned Interactive Bubble Zoom Stage (GSAP ScrollTrigger) -->
+    <section class="skills-stage" id="skills-stage" aria-label="Teaching Skills Showcase">
+      <div class="stage-pin" id="stage-pin">
+        <div class="stage-parallax-bg" aria-hidden="true">
+          <span class="stage-watermark" id="stage-watermark">SKILLS</span>
+          <div class="ambient-ring ring-a"></div>
+          <div class="ambient-ring ring-b"></div>
+          <div class="stage-spine-line"></div>
+          <div class="stage-spine-progress" id="stage-spine-progress"></div>
+        </div>
+
+        <!-- Editorial Left-Flank Prompt (keeps center vertical column completely clear) -->
+        <div class="stage-intro" id="stage-intro">
+          <p class="stage-intro-label">Scroll to explore</p>
+          <h2 class="stage-intro-title">Six core skills.<br /><em>One fluid bubble at a time.</em></h2>
+          <p class="stage-intro-sub">Scroll down to expand each skill bubble, or click any orb to jump right in.</p>
+        </div>
+
+        <!-- Bottom-Left Live Scroll Hint -->
+        <div class="stage-scroll-hint" id="stage-scroll-hint" aria-hidden="true">
+          <span class="hint-track"><span class="hint-dot"></span></span>
+          <span id="stage-hint-text">Scroll to expand</span>
+        </div>
+
+        <!-- Bubbles Container: Dedicated Expanding Canvas + Crisp Floating Orb + Fullscreen Editorial Content -->
+        <div class="bubbles-container" id="bubbles-container">
+
+          <!-- Bubble 1: Python -->
+          <article class="skill-bubble-item" data-index="0" data-name="Python" style="--orb-hi: #5eead4; --orb-mid: #0f766e; --orb-deep: #093d3a; --canvas-bg: radial-gradient(circle at 28% 22%, #14857c 0%, #0f5f59 52%, #07312e 100%);" id="skill-python">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="0" aria-label="Jump to Python Programming & Logic">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 7 3 12 8 17"/><polyline points="16 7 21 12 16 17"/><line x1="13.5" y1="5" x2="10.5" y2="19"/></svg>
+                </span>
+                <span class="bubble-short">Python</span>
+                <span class="bubble-num">01</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">01 / 06</span>
+                  <span class="meta-tag">Programming · Problem Solving</span>
+                </div>
+                <h2 class="content-title">Python Programming &amp; Logic</h2>
+                <p class="content-desc">
+                  Building strong algorithmic foundations with clean, readable Python—helping students move from basic syntax to logical thinking, loops, functions, and practical applications.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Classroom Focus</h3>
+                    <ul>
+                      <li>Step-by-step problem solving &amp; dry-run tracing</li>
+                      <li>Hands-on lab exercises for Classes 5 to 8</li>
+                      <li>Interactive assessments &amp; project evaluation</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Sample Lab Snippet</h3>
+                    <pre><code>def greet_student(name, score):
+    status = "Great job!" if score &gt;= 80 else "Keep practicing!"
+    return f"{name}: {status}"
+
+print(greet_student("Aarav", 92))</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bubble 2: PictoBlox & Block Coding -->
+          <article class="skill-bubble-item" data-index="1" data-name="PictoBlox" style="--orb-hi: #fdba74; --orb-mid: #c2410c; --orb-deep: #5a1c06; --canvas-bg: radial-gradient(circle at 28% 22%, #d45218 0%, #9f350a 52%, #4a1805 100%);" id="skill-pictoblox">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="1" aria-label="Jump to PictoBlox & Block-Based Coding">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.8"/><path d="M13 16.5h7M16.5 13v7"/></svg>
+                </span>
+                <span class="bubble-short">PictoBlox</span>
+                <span class="bubble-num">02</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">02 / 06</span>
+                  <span class="meta-tag">Block Coding · Classes 5–8</span>
+                </div>
+                <h2 class="content-title">PictoBlox &amp; Block-Based Coding</h2>
+                <p class="content-desc">
+                  At Dayawati Modi Public School (CBSE Delhi), I teach block-based programming using PictoBlox so younger learners grasp programming fundamentals, events, and logic intuitively.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Key Outcomes</h3>
+                    <ul>
+                      <li>Visual loops, conditionals &amp; variables without syntax barriers</li>
+                      <li>Animated stories &amp; interactive educational games</li>
+                      <li>Smooth bridge from visual blocks to text-based Python</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Lesson Flow</h3>
+                    <pre><code>[When Green Flag Clicked]
+  └── Forever:
+        ├── If touching sensor → Speak("Detected!")
+        └── Move 10 steps &amp; bounce on edge</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bubble 3: Quarky & Robotics -->
+          <article class="skill-bubble-item" data-index="2" data-name="Quarky" style="--orb-hi: #93c5fd; --orb-mid: #1d4ed8; --orb-deep: #14255c; --canvas-bg: radial-gradient(circle at 28% 22%, #2563eb 0%, #1a43b8 52%, #0f2159 100%);" id="skill-quarky">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="2" aria-label="Jump to Quarky Robotics & Automation">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="3"/><line x1="12" y1="4" x2="12" y2="8"/><circle cx="12" cy="3.5" r="1"/><circle cx="9.5" cy="13.5" r="1.2"/><circle cx="14.5" cy="13.5" r="1.2"/><line x1="9" y1="16.5" x2="15" y2="16.5"/></svg>
+                </span>
+                <span class="bubble-short">Quarky</span>
+                <span class="bubble-num">03</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">03 / 06</span>
+                  <span class="meta-tag">Robotics · Sensors &amp; Automation</span>
+                </div>
+                <h2 class="content-title">Quarky Robotics &amp; Automation</h2>
+                <p class="content-desc">
+                  Conducting introductory Robotics sessions using Quarky—teaching students about sensors, motors, robotics fundamentals, and automation through exciting hands-on lab activities.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Hands-On Modules</h3>
+                    <ul>
+                      <li>Sensor reading &amp; motor control fundamentals</li>
+                      <li>Real-world automation demonstrations in the lab</li>
+                      <li>Safe, collaborative computer &amp; robotics lab management</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Automation Concept</h3>
+                    <pre><code>while robot_active:
+    if read_ultrasonic() &lt; 15:
+        stop_motors()
+        turn_right()
+    else:
+        drive_forward()</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bubble 4: AI & Machine Learning -->
+          <article class="skill-bubble-item" data-index="3" data-name="AI & ML" style="--orb-hi: #6ee7b7; --orb-mid: #047857; --orb-deep: #022f24; --canvas-bg: radial-gradient(circle at 28% 22%, #059669 0%, #066146 52%, #022c20 100%);" id="skill-ai">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="3" aria-label="Jump to Artificial Intelligence Fundamentals">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><line x1="6.7" y1="7.4" x2="9.8" y2="10"/><line x1="17.3" y1="7.4" x2="14.2" y2="10"/><line x1="6.7" y1="16.6" x2="9.8" y2="14"/><line x1="17.3" y1="16.6" x2="14.2" y2="14"/></svg>
+                </span>
+                <span class="bubble-short">AI &amp; ML</span>
+                <span class="bubble-num">04</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">04 / 06</span>
+                  <span class="meta-tag">Emerging Tech · CBSE Curriculum</span>
+                </div>
+                <h2 class="content-title">Artificial Intelligence Fundamentals</h2>
+                <p class="content-desc">
+                  Introducing students to AI applications, machine learning fundamentals, and real-world use cases through practical demonstrations—showing the role of AI in everyday life.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Classroom Highlights</h3>
+                    <ul>
+                      <li>Everyday AI use cases: voice, vision &amp; recommendations</li>
+                      <li>Practical demos of data-driven decision making</li>
+                      <li>Paired with Microsoft Excel charts &amp; data literacy</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Teaching Framework</h3>
+                    <pre><code>Data (Excel / CSV)
+  └── Pattern Recognition (ML Basics)
+        └── Real-World Prediction &amp; Reflection</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bubble 5: SQL & Databases -->
+          <article class="skill-bubble-item" data-index="4" data-name="SQL & DB" style="--orb-hi: #fcd34d; --orb-mid: #b45309; --orb-deep: #4c1f03; --canvas-bg: radial-gradient(circle at 28% 22%, #c9680c 0%, #8f4206 52%, #421c03 100%);" id="skill-sql">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="4" aria-label="Jump to SQL, Triggers & Stored Procedures">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6"/><path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"/></svg>
+                </span>
+                <span class="bubble-short">SQL &amp; DB</span>
+                <span class="bubble-num">05</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">05 / 06</span>
+                  <span class="meta-tag">Silver Level on HackerRank · PostgreSQL</span>
+                </div>
+                <h2 class="content-title">SQL, Triggers &amp; Stored Procedures</h2>
+                <p class="content-desc">
+                  Backed by real industry experience as an SQL Developer Intern at Eazy Business Solutions—proficient in DDL/DML queries, joins, subqueries, triggers, stored procedures, and PostgreSQL with DBeaver.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Database Expertise</h3>
+                    <ul>
+                      <li>DDL &amp; DML query design for efficient management</li>
+                      <li>Complex Joins, Subqueries, Triggers &amp; Procedures</li>
+                      <li>Hands-on PostgreSQL administration using DBeaver</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>SQL Query Example</h3>
+                    <pre><code>SELECT s.name, c.subject, m.score
+FROM students s
+JOIN marks m ON s.id = m.student_id
+JOIN courses c ON c.id = m.course_id
+WHERE m.score &gt;= 85
+ORDER BY m.score DESC;</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bubble 6: Core Java & Backend -->
+          <article class="skill-bubble-item" data-index="5" data-name="Core Java" style="--orb-hi: #cbd5e1; --orb-mid: #334155; --orb-deep: #0b1120; --canvas-bg: radial-gradient(circle at 28% 22%, #334155 0%, #1e293b 52%, #0b1120 100%);" id="skill-java">
+            <div class="bubble-expand-bg" aria-hidden="true"></div>
+            <button type="button" class="bubble-orb" data-jump="5" aria-label="Jump to Core Java & Software Engineering">
+              <span class="bubble-float">
+                <span class="bubble-rim"></span>
+                <span class="bubble-glint"></span>
+                <span class="bubble-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 21 8 12 13 3 8 12 3"/><polyline points="3 12.5 12 17.5 21 12.5"/><polyline points="3 17 12 22 21 17"/></svg>
+                </span>
+                <span class="bubble-short">Core Java</span>
+                <span class="bubble-num">06</span>
+              </span>
+            </button>
+            <div class="bubble-fullscreen-content">
+              <div class="content-inner">
+                <div class="content-meta">
+                  <span class="meta-index">06 / 06</span>
+                  <span class="meta-tag">Java 8 · Spring Boot · Hibernate JPA</span>
+                </div>
+                <h2 class="content-title">Core Java &amp; Software Engineering</h2>
+                <p class="content-desc">
+                  Deep technical command of Core Java, Java 8, OOPs principles, exception handling, multithreading, Spring Boot, and Hibernate JPA ORM—bringing industry-grade rigor into computer science education.
+                </p>
+                <div class="content-grid">
+                  <div class="content-block">
+                    <h3>Core Stack</h3>
+                    <ul>
+                      <li>Object-Oriented Programming &amp; Exception Handling</li>
+                      <li>Multithreading &amp; Java 8 modern features</li>
+                      <li>Spring Boot REST APIs &amp; Hibernate JPA ORM</li>
+                    </ul>
+                  </div>
+                  <div class="content-block code-block">
+                    <h3>Java 8 Example</h3>
+                    <pre><code>List&lt;String&gt; passed = students.stream()
+    .filter(s -&gt; s.getScore() &gt;= 40)
+    .map(Student::getName)
+    .collect(Collectors.toList());</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Refined Floating Skill Rail (Right Flank) -->
+        <nav class="stage-rail" id="stage-indicator" aria-label="Skill bubbles navigation">
+          <button type="button" class="rail-item" data-target="0" aria-label="Python" id="dot-0">
+            <span class="rail-label">Python</span>
+            <span class="rail-dot"></span>
+          </button>
+          <button type="button" class="rail-item" data-target="1" aria-label="PictoBlox" id="dot-1">
+            <span class="rail-label">PictoBlox</span>
+            <span class="rail-dot"></span>
+          </button>
+          <button type="button" class="rail-item" data-target="2" aria-label="Quarky Robotics" id="dot-2">
+            <span class="rail-label">Quarky</span>
+            <span class="rail-dot"></span>
+          </button>
+          <button type="button" class="rail-item" data-target="3" aria-label="AI & Machine Learning" id="dot-3">
+            <span class="rail-label">AI &amp; ML</span>
+            <span class="rail-dot"></span>
+          </button>
+          <button type="button" class="rail-item" data-target="4" aria-label="SQL & Databases" id="dot-4">
+            <span class="rail-label">SQL &amp; DB</span>
+            <span class="rail-dot"></span>
+          </button>
+          <button type="button" class="rail-item" data-target="5" aria-label="Core Java" id="dot-5">
+            <span class="rail-label">Core Java</span>
+            <span class="rail-dot"></span>
+          </button>
+        </nav>
+
+        <!-- Clean Pill Counter -->
+        <div class="stage-counter" id="stage-counter">
+          <span class="counter-current" id="counter-current">00</span>
+          <span class="counter-sep">/</span>
+          <span class="counter-total">06</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Roadmap Section with Scroll-Triggered Animations -->
+    <section class="education-section" id="education" aria-label="Education Roadmap">
+      <div class="parallax-layer edu-watermark" data-speed="0.16" aria-hidden="true">EDUCATION</div>
+
+      <div class="section-container">
+        <div class="edu-header">
+          <p class="section-eyebrow">Academic Roadmap · 2015 – 2026</p>
+          <h2 class="section-title">The learning path behind the teaching.</h2>
+          <p class="section-lead">
+            From CBSE foundations in Bokaro to a Master of Computer Applications (8.69 CGPA) and ongoing Bachelor of Education—scroll through each milestone to trace the journey.
+          </p>
+
+          <!-- Interactive Year Jump Strip -->
+          <div class="edu-year-nav" role="group" aria-label="Jump to education year">
+            <button type="button" class="edu-year-btn is-active" data-edu-target="edu-2015" id="edu-btn-2015">2015–16</button>
+            <button type="button" class="edu-year-btn" data-edu-target="edu-2016" id="edu-btn-2016">2016–18</button>
+            <button type="button" class="edu-year-btn" data-edu-target="edu-2018" id="edu-btn-2018">2018–21</button>
+            <button type="button" class="edu-year-btn" data-edu-target="edu-2021" id="edu-btn-2021">2021–23</button>
+            <button type="button" class="edu-year-btn" data-edu-target="edu-2024" id="edu-btn-2024">2024–26</button>
+          </div>
+        </div>
+
+        <div class="roadmap" id="education-roadmap">
+          <!-- Central Spine + Scroll-Scrubbed Progress Line & Travelling Beacon -->
+          <div class="roadmap-spine" aria-hidden="true">
+            <div class="roadmap-spine-track"></div>
+            <div class="roadmap-spine-fill" id="roadmap-spine-fill"></div>
+            <div class="roadmap-beacon" id="roadmap-beacon"></div>
+          </div>
+
+          <!-- Milestone 1: 2015-2016 (Left) -->
+          <article class="roadmap-item is-left" id="edu-2015" data-step="0" style="--milestone-accent: #1e293b;">
+            <div class="roadmap-node" aria-hidden="true">
+              <span class="node-pulse"></span>
+              <span class="node-core">01</span>
+            </div>
+            <div class="roadmap-branch" aria-hidden="true"></div>
+            <div class="roadmap-card-wrap">
+              <span class="roadmap-ghost-year" aria-hidden="true">2015</span>
+              <div class="roadmap-card">
+                <div class="roadmap-card-top">
+                  <div class="roadmap-year-mask">
+                    <span class="roadmap-year">2015 – 2016</span>
+                  </div>
+                  <span class="roadmap-score">8.0 CGPA</span>
+                </div>
+                <h3 class="roadmap-degree">Matriculation</h3>
+                <p class="roadmap-institution">JNV Bokaro — CBSE Delhi</p>
+                <p class="roadmap-note">
+                  Strong school-level foundation in mathematics, science, and disciplined inquiry under the CBSE curriculum.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 2: 2016-2018 (Right) -->
+          <article class="roadmap-item is-right" id="edu-2016" data-step="1" style="--milestone-accent: #b45309;">
+            <div class="roadmap-node" aria-hidden="true">
+              <span class="node-pulse"></span>
+              <span class="node-core">02</span>
+            </div>
+            <div class="roadmap-branch" aria-hidden="true"></div>
+            <div class="roadmap-card-wrap">
+              <span class="roadmap-ghost-year" aria-hidden="true">2016</span>
+              <div class="roadmap-card">
+                <div class="roadmap-card-top">
+                  <div class="roadmap-year-mask">
+                    <span class="roadmap-year">2016 – 2018</span>
+                  </div>
+                </div>
+                <h3 class="roadmap-degree">Intermediate — PCM</h3>
+                <p class="roadmap-institution">Devi Mahto Memorial Nawadih Bokaro — JAC Ranchi</p>
+                <p class="roadmap-note">
+                  Senior secondary studies in Physics, Chemistry, and Mathematics building analytical and quantitative reasoning.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 3: 2018-2021 (Left) -->
+          <article class="roadmap-item is-left" id="edu-2018" data-step="2" style="--milestone-accent: #1d4ed8;">
+            <div class="roadmap-node" aria-hidden="true">
+              <span class="node-pulse"></span>
+              <span class="node-core">03</span>
+            </div>
+            <div class="roadmap-branch" aria-hidden="true"></div>
+            <div class="roadmap-card-wrap">
+              <span class="roadmap-ghost-year" aria-hidden="true">2018</span>
+              <div class="roadmap-card">
+                <div class="roadmap-card-top">
+                  <div class="roadmap-year-mask">
+                    <span class="roadmap-year">2018 – 2021</span>
+                  </div>
+                  <span class="roadmap-score">68.50%</span>
+                </div>
+                <h3 class="roadmap-degree">Bachelor of Computer Maintenance</h3>
+                <p class="roadmap-institution">Marwari College Ranchi — Ranchi University</p>
+                <p class="roadmap-note">
+                  Aggregate of 68.50% focused on computer fundamentals, system maintenance, hardware concepts, and programming basics.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 4: 2021-2023 (Right) -->
+          <article class="roadmap-item is-right" id="edu-2021" data-step="3" style="--milestone-accent: #0f766e;">
+            <div class="roadmap-node" aria-hidden="true">
+              <span class="node-pulse"></span>
+              <span class="node-core">04</span>
+            </div>
+            <div class="roadmap-branch" aria-hidden="true"></div>
+            <div class="roadmap-card-wrap">
+              <span class="roadmap-ghost-year" aria-hidden="true">2021</span>
+              <div class="roadmap-card">
+                <div class="roadmap-card-top">
+                  <div class="roadmap-year-mask">
+                    <span class="roadmap-year">2021 – 2023</span>
+                  </div>
+                  <span class="roadmap-score">8.69 CGPA</span>
+                </div>
+                <h3 class="roadmap-degree">Master of Computer Applications (MCA)</h3>
+                <p class="roadmap-institution">Marwari College Ranchi — Ranchi University</p>
+                <p class="roadmap-note">
+                  Graduated with 8.69 CGPA—mastering Python, Core Java, Java 8, Spring Boot, Hibernate JPA ORM, and SQL database engineering.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 5: 2024-2026 (Left) -->
+          <article class="roadmap-item is-left" id="edu-2024" data-step="4" style="--milestone-accent: #c2410c;">
+            <div class="roadmap-node" aria-hidden="true">
+              <span class="node-pulse"></span>
+              <span class="node-core">05</span>
+            </div>
+            <div class="roadmap-branch" aria-hidden="true"></div>
+            <div class="roadmap-card-wrap">
+              <span class="roadmap-ghost-year" aria-hidden="true">2024</span>
+              <div class="roadmap-card">
+                <div class="roadmap-card-top">
+                  <div class="roadmap-year-mask">
+                    <span class="roadmap-year">2024 – 2026</span>
+                  </div>
+                  <span class="roadmap-score">Appearing</span>
+                </div>
+                <h3 class="roadmap-degree">Bachelor of Education (B.Ed)</h3>
+                <p class="roadmap-institution">Bokaro Steel City College, Bokaro — BBMKU Dhanbad</p>
+                <p class="roadmap-note">
+                  Advancing classroom management, lesson planning, modern teaching methodologies, and student assessment skills.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Roadmap Destination Cap -->
+        <div class="roadmap-destination" id="roadmap-destination">
+          <span class="dest-dot" aria-hidden="true"></span>
+          <div class="dest-content">
+            <span class="dest-label">Next Chapter</span>
+            <p class="dest-text">BPSC STET Paper 2 Qualified · TGT Computer Educator</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section with Parallax -->
+    <section class="philosophy" id="philosophy">
+      <div class="parallax-layer phil-watermark" data-speed="0.14" aria-hidden="true">JOURNEY</div>
+      <div class="section-container">
+        <div class="phil-header">
+          <p class="section-eyebrow">Experience &amp; Credentials</p>
+          <h2 class="section-title">Educator at heart. Engineer in practice.</h2>
+          <p class="section-lead">
+            <strong>TGT Computer — Dayawati Modi Public School (CBSE Delhi)</strong>, Chandil (July 2026 – Till Now) · Previously <strong>SQL Developer Intern — Eazy Business Solutions</strong> (Feb–June 2023).
+          </p>
+        </div>
+
+        <!-- Editorial Portrait Spread (palette-matched, backgrounds cleaned) -->
+        <div class="phil-gallery" id="phil-gallery">
+          <figure class="gallery-card gallery-card--wide" id="gallery-scenic">
+            <div class="gallery-frame">
+              <img
+                src="https://gvy5hycpll3heebn.public.blob.vercel-storage.com/portfolio/about-portrait.jpg"
+                alt="Trilochan Choudhary overlooking the hills near Jharkhand"
+                class="gallery-img"
+                width="1080"
+                height="810"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="caption-index">01</span>
+              <span>Perspective beyond the lab · Jharkhand</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--tall" id="gallery-candid">
+            <div class="gallery-frame">
+              <img
+                src="https://gvy5hycpll3heebn.public.blob.vercel-storage.com/portfolio/candid-portrait.jpg"
+                alt="Candid studio portrait of Trilochan Choudhary smiling"
+                class="gallery-img"
+                width="840"
+                height="1120"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="caption-index">02</span>
+              <span>Curiosity, patience &amp; mentorship</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-number">8.69</span>
+            <span class="stat-label">MCA CGPA (Ranchi Univ.)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">STET</span>
+            <span class="stat-label">BPSC Paper 2 Qualified</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Silver</span>
+            <span class="stat-label">SQL Level at HackerRank</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">B.Ed</span>
+            <span class="stat-label">2024–2026 (Appearing)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="section-container contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2 class="section-title">Let’s build engaging CS classrooms together.</h2>
+          <p class="section-lead">
+            Open to Computer Science teaching positions, workshops, and academic collaborations.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:trilochanchoudhary1@gmail.com" class="contact-link" id="contact-email">trilochanchoudhary1@gmail.com</a>
+            <span class="contact-location">+91 7488622884 · Bokaro, Jharkhand</span>
+            <div style="display:flex; gap:1rem; margin-top:0.75rem; flex-wrap:wrap;">
+              <a href="https://linkedin.com/in/tc0799" target="_blank" rel="noopener noreferrer" class="contact-location">LinkedIn ↗</a>
+              <a href="https://github.com/TriChoudhary" target="_blank" rel="noopener noreferrer" class="contact-location">GitHub ↗</a>
+              <a href="https://hackerrank.com/jjjsssrrrsk" target="_blank" rel="noopener noreferrer" class="contact-location">HackerRank ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="26dae6cf-ed9f-4c0f-9968-4d181e6ed74c" />
+          <input type="hidden" name="subject" value="New message from Trilochan Choudhary CS Portfolio" />
+          <input type="hidden" name="from_name" value="Trilochan Choudhary CS Portfolio" />
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Principal / Coordinator Name" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="email" placeholder="principal@school.edu" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the teaching role or collaboration..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="contact-submit-btn">Send Message</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Trilochan Choudhary · Built with GSAP ScrollTrigger &amp; Hosted on Vercel</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
