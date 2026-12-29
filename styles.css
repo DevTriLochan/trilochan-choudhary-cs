@@ -840,19 +840,8 @@ body {
   background: currentColor;
 }
 
-.stage-pin.is-expanded .rail-item {
-  color: rgba(248, 250, 252, 0.68);
-}
-
-.stage-pin.is-expanded .rail-item:hover {
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.14);
-}
-
 .stage-pin.is-expanded .rail-item.is-active {
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.2);
-  border-color: rgba(255, 255, 255, 0.3);
+  border-color: rgba(26, 25, 23, 0.22);
 }
 
 /* Bottom-Right Crisp Pill Counter (no backdrop-filter stall) */
@@ -881,9 +870,7 @@ body {
 }
 
 .stage-pin.is-expanded .stage-counter {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.28);
-  color: #f8fafc;
+  border-color: rgba(26, 25, 23, 0.2);
 }
 
 .section-container {
@@ -1727,9 +1714,9 @@ body {
   }
 
   .bubble-fullscreen-content {
-    padding: calc(76px + 1.25rem) 1.5rem 4.75rem;
-    overflow-y: auto;
-    align-items: flex-start;
+    padding: 1.25rem;
+    align-items: center;
+    justify-content: center;
   }
 
   .stage-rail {
